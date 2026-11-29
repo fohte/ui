@@ -45,6 +45,7 @@ import {
   SelectValue,
 } from '@fohte/ui/select'
 import { SegmentedControl } from '@fohte/ui/segmented-control'
+import { Skeleton } from '@fohte/ui/skeleton'
 import { Tabs, TabsList, TabsPanel, TabsTab } from '@fohte/ui/tabs'
 import { Textarea } from '@fohte/ui/textarea'
 import { Tooltip, TooltipContent, TooltipTrigger } from '@fohte/ui/tooltip'
