@@ -7,7 +7,7 @@
     "type": "git",
     "url": "https://github.com/fohte/ui.git"
   },
-  "packageManager": "pnpm@12.4.2",
+  "packageManager": "pnpm@12.10.0",
   "type": "module",
   "exports": {
     "./tokens.css": "./tokens.css",
