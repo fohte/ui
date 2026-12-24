@@ -44,13 +44,10 @@ jobs:
     if: needs.detect-changes-root.outputs.changed == 'true'
     runs-on: ubuntu-latest
     strategy:
-<<<<<<< before updating
-||||||| last update
-=======
       fail-fast: false
->>>>>>> after updating
       matrix:
-<<<<<<< before updating
+        # Project names must match vitest.screenshot.config.ts for --project selection.
+        # They also make vrt-screenshots-<project>-<shard> artifact names unique per run.
         include:
           # The capture action strips screenshots-dir from artifact paths.
           # This keeps existing desktop keys while placing mobile under its own prefix.
@@ -58,14 +55,6 @@ jobs:
             screenshots_dir: __screenshots__/desktop
           - project: storybook-screenshot-ui-mobile
             screenshots_dir: __screenshots__
-||||||| last update
-=======
-        # Project names must match vitest.screenshot.config.ts for --project selection.
-        # They also make vrt-screenshots-<project>-<shard> artifact names unique per run.
-        project:
-          - storybook-screenshot-ui
-          - storybook-screenshot-ui-mobile
->>>>>>> after updating
     timeout-minutes: 30
     permissions:
       contents: read

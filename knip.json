@@ -7,5 +7,11 @@
     "reg-publish-s3-plugin",
     "reg-simple-keygen-plugin"
   ],
-  "ignore": ["commitlint-plugin-no-external-refs.cjs"]
+  "ignore": ["commitlint-plugin-no-external-refs.cjs"],
+  "project": [
+    "**!",
+    "!**/*.fixtures.tsx!",
+    "!src/storybook-utils.ts!",
+    "!src/storybook.css!"
+  ]
 }
