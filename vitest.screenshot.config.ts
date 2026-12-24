@@ -20,6 +20,7 @@ export default defineConfig({
         viewport: DESKTOP_VIEWPORT,
         screenshotsSubdir: 'desktop',
         setupFiles: ['./.storybook/vitest.setup.screenshot.ts'],
+        excludeTags: ['mobile-only'],
       }),
       createStorybookProject({
         name: 'storybook-screenshot-ui-mobile',
@@ -27,6 +28,7 @@ export default defineConfig({
         viewport: MOBILE_VIEWPORT,
         screenshotsSubdir: 'mobile',
         setupFiles: ['./.storybook/vitest.setup.screenshot.ts'],
+        excludeTags: ['desktop-only'],
       }),
     ],
   },
